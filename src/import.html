@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+    <style>
+      body { width: auto; }
+      .pad { padding: 14px 12px; }
+      .pad p { margin: 0 0 12px; font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <header class="bar"><div class="brand">calcite · import</div></header>
+    <div class="pad">
+      <p id="msg">choose a calcite JSON export to import.</p>
+      <input id="file" type="file" accept="application/json,.json" />
+      <div id="choice" class="editor-actions" hidden style="padding: 14px 0 0">
+        <button id="merge" class="primary wide">merge</button>
+        <button id="replace" class="danger">replace all</button>
+      </div>
+    </div>
+    <p id="note" class="note"></p>
+    <script src="import.js"></script>
+  </body>
+</html>
